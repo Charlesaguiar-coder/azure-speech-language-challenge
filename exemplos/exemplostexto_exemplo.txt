@@ -1,0 +1,1 @@
+Este é um texto de exemplo para testes de Azure Language Studio.
